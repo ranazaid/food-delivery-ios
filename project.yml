@@ -1,0 +1,17 @@
+name: FoodDelivery
+options:
+  bundleIdPrefix: com.zaidmubbasher
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FoodDelivery:
+    type: application
+    platform: iOS
+    sources: [FoodDelivery]
+    settings:
+      base:
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0
+        SWIFT_VERSION: 5.9
